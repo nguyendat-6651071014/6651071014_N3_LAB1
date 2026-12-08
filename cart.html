@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng | Camera của riêng bạn</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Styles/style.css">
+    <link rel="stylesheet" href="Styles/products.css">
+    <link rel="stylesheet" href="Styles/responsive.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="container"><span>Camera của riêng bạn — Khơi nguồn cảm hứng nhiếp ảnh</span><span>Hotline:
+                0707085820</span></div>
+    </div>
+    <header class="header">
+        <div class="container header-row"><a class="logo" href="index.html">Camera của riêng bạn</a>
+            <form class="search-form"><input type="search" name="search"
+                    placeholder="Tìm máy ảnh, ống kính, thương hiệu..."><button>⌕</button></form>
+            <div class="head-actions"><a href="compare.html">So sánh</a><a href="favorites.html">Yêu thích <span
+                        id="favoriteCount">0</span></a><a href="cart.html">Giỏ hàng <span
+                        class="cart-count">0</span></a></div><button class="menu-toggle" aria-label="Mở menu">☰</button>
+        </div>
+    </header>
+    <nav class="nav">
+        <div class="container nav-row"><a class="" href="index.html">Trang chủ</a><a class="" href="cameras.html">Máy
+                ảnh</a><a class="" href="lenses.html">Ống kính</a><a class="" href="accessories.html">Phụ kiện</a><a
+                class="" href="camera-finder.html">Tư vấn chọn máy</a><a class="" href="knowledge.html">Kiến thức</a><a
+                class="" href="contact.html">Liên hệ</a></div>
+    </nav>
+    <main>
+        <section class="page-banner">
+            <div class="container"><span class="eyebrow">CAMERAPRO / GIỎ HÀNG</span>
+                <h1>Giỏ hàng</h1>
+                <div class="breadcrumb"><a href="index.html">Trang chủ</a> / Giỏ hàng</div>
+            </div>
+        </section>
+        <section class="section container">
+            <div class="cart-layout">
+                <div>
+                    <div class="section-head">
+                        <div><span class="eyebrow">YOUR CART</span>
+                            <h2>Sản phẩm trong giỏ</h2>
+                        </div><button class="btn btn-outline" id="clearCart">Xóa giỏ hàng</button>
+                    </div>
+                    <div id="cartItems"></div>
+                </div>
+                <aside class="summary-card">
+                    <h3>Tóm tắt đơn hàng</h3>
+                    <div class="summary-line"><span>Số sản phẩm</span><b id="cartItemCount">0</b></div>
+                    <div class="summary-line total"><span>Tạm tính</span><b id="cartTotal">0 ₫</b></div>
+                    <p class="muted">Điền thông tin để tạo đơn đặt hàng. Tồn kho được cập nhật trên máy chủ sau khi xác
+                        nhận đơn hàng.</p>
+                    <form id="checkoutForm" class="checkout-form">
+                        <label>Họ và tên<input id="buyerName" name="name" required maxlength="80"
+                                autocomplete="name"></label>
+                        <label>Số điện thoại<input id="buyerPhone" name="phone" required pattern="[0-9+ .-]{9,16}"
+                                autocomplete="tel"></label>
+                        <label>Email<input id="buyerEmail" name="email" type="email" required
+                                autocomplete="email"></label>
+                        <label>Địa chỉ nhận hàng<textarea id="buyerAddress" name="address" rows="3" required
+                                maxlength="250" autocomplete="street-address"></textarea></label>
+                        <label>Phương thức thanh toán<select id="paymentMethod">
+                                <option value="cod">Thanh toán khi nhận hàng (COD)</option>
+                                <option value="bank">Chuyển khoản ngân hàng bằng QR</option>
+                            </select></label>
+                        <div id="qrPayment" class="qr-payment" hidden>
+                            <h4>Thanh toán QR</h4>
+                            <p>Quét mã QR sau khi cửa hàng xác nhận đơn. Nội dung chuyển khoản sẽ gắn mã đơn hàng để đối
+                                soát.</p>
+                            <div id="qrCodeBox" class="qr-code-box">Cần cấu hình ngân hàng nhận tiền trong
+                                <b>Scripts/payment-config.js</b> trước khi sử dụng QR thật.</div><small>Không chuyển
+                                khoản vào tài khoản chưa được cửa hàng xác nhận.</small>
+                        </div>
+                        <div class="checkout-policy"><b>Thông tin & chính sách thanh toán</b>
+                            <p>Đơn hàng được tiếp nhận sau khi khách xác nhận thông tin. Với COD, khách thanh toán khi
+                                nhận hàng và kiểm tra ngoại quan theo hướng dẫn giao nhận. Với chuyển khoản, chỉ thanh
+                                toán sau khi nhận xác nhận đơn và thông tin tài khoản chính thức từ cửa hàng. Không cung
+                                cấp mã OTP, mật khẩu ngân hàng hoặc thông tin thẻ cho bất kỳ nhân viên nào.</p>
+                            <p>Chính sách kiểm hàng: đối chiếu đúng model, màu sắc, phụ kiện, tình trạng ngoại hình và
+                                số serial trên phiếu giao. Nếu sản phẩm có dấu hiệu không đúng mô tả, hãy ghi nhận ngay
+                                khi nhận hàng và liên hệ cửa hàng qua số 0707085820 hoặc email
+                                6641071014@st.utc2.edu.vn.</p>
+                            <p>Chính sách đổi trả/bảo hành: thời hạn và điều kiện cụ thể được ghi trên xác nhận đơn
+                                hàng/phiếu bảo hành theo từng sản phẩm. Sản phẩm đã qua sử dụng cần có báo cáo ngoại
+                                hình, chức năng và số shot (nếu có) trước khi khách đồng ý mua.</p>
+                            <p>Chính sách bảo mật: thông tin liên hệ và địa chỉ chỉ được sử dụng để xử lý đơn hàng, giao
+                                nhận và hỗ trợ sau bán; không công khai cho bên không liên quan.</p>
+                        </div>
+                        <button class="btn btn-primary full" type="submit">Xác nhận đặt hàng</button>
+                        <p id="checkoutFeedback" class="form-feedback" aria-live="polite"></p>
+                    </form><a href="cameras.html" class="btn btn-outline full">Tiếp tục mua sắm</a>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><a class="logo logo-light" href="index.html">Camera của riêng bạn</a>
+                <p>Không gian khám phá thiết bị nhiếp ảnh và kiến thức dành cho người yêu hình ảnh.</p>
+            </div>
+            <div><b>Khám phá</b><a href="cameras.html">Máy ảnh</a><a href="lenses.html">Ống kính</a><a
+                    href="accessories.html">Phụ kiện</a></div>
+            <div><b>Hỗ trợ</b><a href="camera-finder.html">Tư vấn chọn máy</a><a href="knowledge.html">Kiến thức</a><a
+                    href="contact.html">Liên hệ</a></div>
+            <div><b>Thông tin</b><span>Hotline: 0707085820</span><span>Email: 6641071014@st.utc2.edu.vn</span><span>Tư
+                    vấn sản phẩm, kiểm tra tình trạng và hỗ trợ sau mua qua hotline hoặc email chính thức.</span></div>
+        </div>
+        <div class="container footer-bottom">© 2026 Camera của riêng bạn.</div>
+    </footer>
+    <div id="toast" class="toast"></div>
+    <script src="Scripts/payment-config.js"></script>
+    <script src="Scripts/data.js"></script>
+    <script src="Scripts/main.js"></script>
+    <script src="Scripts/cart.js"></script>
+</body>
+
+</html>

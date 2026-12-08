@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>So sánh máy ảnh | Camera của riêng bạn</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Styles/style.css">
+    <link rel="stylesheet" href="Styles/products.css">
+    <link rel="stylesheet" href="Styles/responsive.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="container"><span>Camera của riêng bạn — Khơi nguồn cảm hứng nhiếp ảnh</span><span>Hotline:
+                0707085820</span></div>
+    </div>
+    <header class="header">
+        <div class="container header-row"><a class="logo" href="index.html">Camera của riêng bạn</a>
+            <form class="search-form"><input type="search" name="search"
+                    placeholder="Tìm máy ảnh, ống kính, thương hiệu..."><button>⌕</button></form>
+            <div class="head-actions"><a href="compare.html">So sánh</a><a href="favorites.html">Yêu thích <span
+                        id="favoriteCount">0</span></a><a href="cart.html">Giỏ hàng <span
+                        class="cart-count">0</span></a></div><button class="menu-toggle" aria-label="Mở menu">☰</button>
+        </div>
+    </header>
+    <nav class="nav">
+        <div class="container nav-row"><a class="" href="index.html">Trang chủ</a><a class="" href="cameras.html">Máy
+                ảnh</a><a class="" href="lenses.html">Ống kính</a><a class="" href="accessories.html">Phụ kiện</a><a
+                class="" href="camera-finder.html">Tư vấn chọn máy</a><a class="" href="knowledge.html">Kiến thức</a><a
+                class="" href="contact.html">Liên hệ</a></div>
+    </nav>
+    <main>
+        <section class="page-banner">
+            <div class="container"><span class="eyebrow">CAMERAPRO / SO SÁNH MÁY ẢNH</span>
+                <h1>So sánh máy ảnh</h1>
+                <div class="breadcrumb"><a href="index.html">Trang chủ</a> / So sánh máy ảnh</div>
+            </div>
+        </section>
+        <section class="section container">
+            <div class="compare-controls">
+                <div><span class="eyebrow">COMPARE CAMERAS</span>
+                    <h2>Đặt các mẫu máy cạnh nhau</h2>
+                    <p>Chọn tối đa ba máy ảnh để so sánh thông số.</p>
+                </div>
+                <div class="compare-selects"><select id="compareCamera1"></select><select
+                        id="compareCamera2"></select><select id="compareCamera3"></select><button id="compareButton"
+                        class="btn btn-primary">So sánh ngay</button></div>
+            </div>
+            <div id="compareResult" class="compare-result"></div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><a class="logo logo-light" href="index.html">Camera của riêng bạn</a>
+                <p>Không gian khám phá thiết bị nhiếp ảnh và kiến thức dành cho người yêu hình ảnh.</p>
+            </div>
+            <div><b>Khám phá</b><a href="cameras.html">Máy ảnh</a><a href="lenses.html">Ống kính</a><a
+                    href="accessories.html">Phụ kiện</a></div>
+            <div><b>Hỗ trợ</b><a href="camera-finder.html">Tư vấn chọn máy</a><a href="knowledge.html">Kiến thức</a><a
+                    href="contact.html">Liên hệ</a></div>
+            <div><b>Thông tin</b><span>Hotline: 0707085820</span><span>Email: 6641071014@st.utc2.edu.vn</span><span>Tư
+                    vấn sản phẩm, kiểm tra tình trạng và hỗ trợ sau mua qua hotline hoặc email chính thức.</span></div>
+        </div>
+        <div class="container footer-bottom">© 2026 Camera của riêng bạn.</div>
+    </footer>
+    <div id="toast" class="toast"></div>
+    <script src="Scripts/data.js"></script>
+    <script src="Scripts/main.js"></script>
+    <script src="Scripts/compare.js"></script>
+</body>
+
+</html>

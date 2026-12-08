@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tư vấn chọn máy ảnh | Camera của riêng bạn</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Styles/style.css">
+    <link rel="stylesheet" href="Styles/products.css">
+    <link rel="stylesheet" href="Styles/responsive.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="container"><span>Camera của riêng bạn — Khơi nguồn cảm hứng nhiếp ảnh</span><span>Hotline:
+                0707085820</span></div>
+    </div>
+    <header class="header">
+        <div class="container header-row"><a class="logo" href="index.html">Camera của riêng bạn</a>
+            <form class="search-form"><input type="search" name="search"
+                    placeholder="Tìm máy ảnh, ống kính, thương hiệu..."><button>⌕</button></form>
+            <div class="head-actions"><a href="compare.html">So sánh</a><a href="favorites.html">Yêu thích <span
+                        id="favoriteCount">0</span></a><a href="cart.html">Giỏ hàng <span
+                        class="cart-count">0</span></a></div><button class="menu-toggle" aria-label="Mở menu">☰</button>
+        </div>
+    </header>
+    <nav class="nav">
+        <div class="container nav-row"><a class="" href="index.html">Trang chủ</a><a class="" href="cameras.html">Máy
+                ảnh</a><a class="" href="lenses.html">Ống kính</a><a class="" href="accessories.html">Phụ kiện</a><a
+                class="" href="camera-finder.html">Tư vấn chọn máy</a><a class="" href="knowledge.html">Kiến thức</a><a
+                class="" href="contact.html">Liên hệ</a></div>
+    </nav>
+    <main>
+        <section class="page-banner">
+            <div class="container"><span class="eyebrow">CAMERAPRO / TƯ VẤN CHỌN MÁY ẢNH</span>
+                <h1>Tư vấn chọn máy ảnh</h1>
+                <div class="breadcrumb"><a href="index.html">Trang chủ</a> / Tư vấn chọn máy ảnh</div>
+            </div>
+        </section>
+        <section class="section container">
+            <div class="finder-layout">
+                <div class="finder-intro"><span class="eyebrow">CAMERA FINDER</span>
+                    <h2>Tìm chiếc máy phù hợp với cách bạn chụp</h2>
+                    <p>Chọn các tiêu chí bên dưới. Hệ thống sẽ gợi ý tối đa sáu mẫu máy còn hàng, được xếp theo mức độ
+                        phù hợp.</p>
+                    <div class="finder-note">Gợi ý chỉ mang tính tham khảo. Hãy cân nhắc trải nghiệm cầm nắm, ngân sách
+                        và hệ ống kính trước khi chọn mua.</div>
+                </div>
+                <form id="cameraFinderForm" class="finder-form"><label>Bạn thường chụp gì?<select name="purpose">
+                            <option value="travel">Du lịch, đời thường</option>
+                            <option value="portrait">Chân dung</option>
+                            <option value="video">Quay video, vlog</option>
+                            <option value="professional">Công việc chuyên sâu</option>
+                            <option value="beginner">Học nhiếp ảnh</option>
+                        </select></label><label>Ngân sách tối đa<select name="budget">
+                            <option value="20000000">20 triệu</option>
+                            <option value="30000000">30 triệu</option>
+                            <option value="45000000">45 triệu</option>
+                            <option value="70000000">70 triệu</option>
+                            <option value="all">Chưa xác định</option>
+                        </select></label><label>Thương hiệu yêu thích<select name="brand">
+                            <option value="all">Không giới hạn</option>
+                            <option>Canon</option>
+                            <option>Fujifilm</option>
+                            <option>Sony</option>
+                        </select></label><label>Kinh nghiệm<select name="experience">
+                            <option value="beginner">Mới bắt đầu</option>
+                            <option value="intermediate">Đã có kinh nghiệm</option>
+                            <option value="professional">Chuyên sâu</option>
+                        </select></label><label>Cảm biến mong muốn<select name="sensor">
+                            <option value="all">Không giới hạn</option>
+                            <option>APS-C</option>
+                            <option>Full Frame</option>
+                        </select></label><label>Bạn đang có ống kính?<select name="existingLens">
+                            <option value="none">Chưa có</option>
+                            <option value="canon-rf">Canon RF / RF-S</option>
+                            <option value="canon-ef">Canon EF / EF-S</option>
+                            <option value="fuji-x">Fujifilm X</option>
+                            <option value="sony-e">Sony E / FE</option>
+                            <option value="other">Hệ ngàm khác / chưa rõ</option>
+                        </select></label><button class="btn btn-primary full">Tìm máy phù hợp</button></form>
+            </div>
+            <div id="finderResult" class="finder-results"></div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><a class="logo logo-light" href="index.html">Camera của riêng bạn</a>
+                <p>Không gian khám phá thiết bị nhiếp ảnh và kiến thức dành cho người yêu hình ảnh.</p>
+            </div>
+            <div><b>Khám phá</b><a href="cameras.html">Máy ảnh</a><a href="lenses.html">Ống kính</a><a
+                    href="accessories.html">Phụ kiện</a></div>
+            <div><b>Hỗ trợ</b><a href="camera-finder.html">Tư vấn chọn máy</a><a href="knowledge.html">Kiến thức</a><a
+                    href="contact.html">Liên hệ</a></div>
+            <div><b>Thông tin</b><span>Hotline: 0707085820</span><span>Email: 6641071014@st.utc2.edu.vn</span><span>Tư
+                    vấn sản phẩm, kiểm tra tình trạng và hỗ trợ sau mua qua hotline hoặc email chính thức.</span></div>
+        </div>
+        <div class="container footer-bottom">© 2026 Camera của riêng bạn.</div>
+    </footer>
+    <div id="toast" class="toast"></div>
+    <script src="Scripts/data.js"></script>
+    <script src="Scripts/main.js"></script>
+    <script src="Scripts/finder.js"></script>
+</body>
+
+</html>

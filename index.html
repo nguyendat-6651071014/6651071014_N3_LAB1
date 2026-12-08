@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camera của riêng bạn | Máy ảnh & ống kính</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Styles/style.css">
+    <link rel="stylesheet" href="Styles/products.css">
+    <link rel="stylesheet" href="Styles/responsive.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="container"><span>Camera của riêng bạn — Khơi nguồn cảm hứng nhiếp ảnh</span><span>Hotline:
+                0707085820 · Hỗ trợ 09:00–21:00</span></div>
+    </div>
+    <header class="header">
+        <div class="container header-row">
+            <a class="logo" href="index.html">Camera của riêng bạn</a>
+            <form class="search-form"><input type="search" name="search"
+                    placeholder="Tìm máy ảnh, ống kính, thương hiệu..." aria-label="Tìm kiếm"><button>⌕</button></form>
+            <div class="head-actions"><a href="compare.html">So sánh</a><a href="favorites.html">Yêu thích <span
+                        id="favoriteCount">0</span></a><a href="cart.html">Giỏ hàng <span
+                        class="cart-count">0</span></a></div>
+            <button class="menu-toggle" aria-label="Mở menu">☰</button>
+        </div>
+    </header>
+    <nav class="nav">
+        <div class="container nav-row">
+            <a class="active" href="index.html">Trang chủ</a><a href="cameras.html">Máy ảnh</a><a href="lenses.html">Ống
+                kính</a><a href="accessories.html">Phụ kiện</a><a href="camera-finder.html">Tư vấn chọn máy</a><a
+                href="knowledge.html">Kiến thức</a><a href="contact.html">Liên hệ</a>
+        </div>
+    </nav>
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-copy"><span class="eyebrow">CAMERAPRO STORE</span>
+                    <h1>Lưu giữ khoảnh khắc.<br><em>Kể câu chuyện của bạn.</em></h1>
+                    <p>Khám phá máy ảnh Canon, Fujifilm, Sony cùng hệ sinh thái ống kính và phụ kiện được chọn lọc.</p>
+                    <div class="hero-buttons"><a class="btn btn-primary" href="cameras.html">Khám phá máy ảnh</a><a
+                            class="btn btn-outline" href="camera-finder.html">Tìm máy phù hợp</a></div>
+                    <div class="hero-points"><span>✓ Thông tin rõ ràng</span><span>✓ Kiểm tra tương thích</span><span>✓
+                            Tư vấn lựa chọn</span></div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-orbit"></div>
+                    <div class="hero-camera">📷</div>
+                    <div class="floating-card"><b>Camera của riêng bạn Selection</b><span>Thiết bị cho mọi góc
+                            nhìn</span></div>
+                </div>
+            </div>
+        </section>
+        <section class="container trust-strip">
+            <div><b>03</b><span>Thương hiệu chính</span></div>
+            <div><b>18+</b><span>Mẫu máy ảnh</span></div>
+            <div><b>01</b><span>Bộ kiểm tra ngàm</span></div>
+            <div><b>03</b><span>Thương hiệu máy ảnh</span></div>
+        </section>
+        <section class="section container">
+            <div class="section-head">
+                <div><span class="eyebrow">BRANDS</span>
+                    <h2>Chọn thương hiệu bạn yêu thích</h2>
+                    <p>Ba hệ máy phổ biến với đặc trưng riêng.</p>
+                </div><a class="text-link" href="cameras.html">Tất cả máy ảnh →</a>
+            </div>
+            <div class="brand-grid"><a href="cameras.html?brand=Canon" class="brand-card canon"><span>01 / CAMERA
+                        SYSTEM</span><b>Canon</b><small>RF · RF-S · EF</small></a><a href="cameras.html?brand=Fujifilm"
+                    class="brand-card fuji"><span>02 / CAMERA SYSTEM</span><b>FUJIFILM</b><small>X Mount</small></a><a
+                    href="cameras.html?brand=Sony" class="brand-card sony"><span>03 / CAMERA
+                        SYSTEM</span><b>SONY</b><small>E Mount · FE</small></a></div>
+        </section>
+        <section class="section section-soft">
+            <div class="container">
+                <div class="section-head">
+                    <div><span class="eyebrow">FEATURED GEAR</span>
+                        <h2>Sản phẩm nổi bật</h2>
+                        <p>Máy ảnh, ống kính và phụ kiện được tuyển chọn.</p>
+                    </div><a class="text-link" href="cameras.html">Xem danh mục →</a>
+                </div>
+                <div class="product-grid" id="featuredProducts"></div>
+            </div>
+        </section>
+        <section class="section container">
+            <div class="section-head">
+                <div><span class="eyebrow">SHOP BY TYPE</span>
+                    <h2>Tìm theo nhu cầu sử dụng</h2>
+                </div>
+            </div>
+            <div class="category-grid"><a href="cameras.html?type=Mirrorless"><span>📸</span><b>Mirrorless</b><small>Nhỏ
+                        gọn, linh hoạt</small></a><a href="cameras.html?type=DSLR"><span>📷</span><b>DSLR</b><small>Trải
+                        nghiệm kính ngắm quang học</small></a><a
+                    href="cameras.html?type=Compact"><span>🌆</span><b>Compact</b><small>Gọn nhẹ mỗi ngày</small></a><a
+                    href="lenses.html"><span>🔭</span><b>Ống kính</b><small>Mở rộng góc sáng tạo</small></a></div>
+        </section>
+        <section class="advisor-band">
+            <div class="container advisor-inner">
+                <div><span class="eyebrow">NOT SURE WHAT TO BUY?</span>
+                    <h2>Chọn máy ảnh dễ hơn với Camera Finder</h2>
+                    <p>Trả lời vài tiêu chí về ngân sách, mục đích và hệ ống kính hiện có để nhận gợi ý.</p>
+                </div><a class="btn btn-light" href="camera-finder.html">Bắt đầu tư vấn →</a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><a class="logo logo-light" href="index.html">Camera của riêng bạn</a>
+                <p>Không gian khám phá thiết bị nhiếp ảnh và kiến thức dành cho người yêu hình ảnh.</p>
+            </div>
+            <div><b>Khám phá</b><a href="cameras.html">Máy ảnh</a><a href="lenses.html">Ống kính</a><a
+                    href="accessories.html">Phụ kiện</a></div>
+            <div><b>Hỗ trợ</b><a href="camera-finder.html">Tư vấn chọn máy</a><a href="knowledge.html">Kiến thức</a><a
+                    href="contact.html">Liên hệ</a></div>
+            <div><b>Thông tin</b><span>Hotline: 0707085820</span><span>Email: 6641071014@st.utc2.edu.vn</span><span>Tư
+                    vấn và hỗ trợ mua sắm thiết bị nhiếp ảnh.</span></div>
+        </div>
+        <div class="container footer-bottom">© 2026 Camera của riêng bạn. Giá và tồn kho cần được cửa hàng xác nhận tại
+            thời điểm đặt hàng.</div>
+    </footer>
+    <div id="toast" class="toast"></div>
+    <script src="Scripts/data.js"></script>
+    <script src="Scripts/main.js"></script>
+    <script src="Scripts/products.js"></script>
+</body>
+
+</html>
